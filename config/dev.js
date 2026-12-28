@@ -1,10 +1,10 @@
 require('dotenv').config();
-module.exports={
-    DATABASE:"mongodb+srv://sarthak:eAtP79bfVzuTCZ12@cluster0.p7hpn.mongodb.net/?retryWrites=true&w=majority",
-    EMAIL:"sarthjain830@gmail.com",
-    PORT:1337,
-    NODE_MAILER_EMAIL:"noreplymykindainsta@gmail.com",
-    PASSWORD:"wqikweqsnrvlltqy"
 
-}
-
+// Values come from environment variables, or a local .env file (see .env.example)
+module.exports = {
+    DATABASE: process.env.DATABASE,
+    EMAIL: process.env.EMAIL,
+    PORT: process.env.PORT || 1337,
+    NODE_MAILER_EMAIL: process.env.NODE_MAILER_EMAIL,
+    PASSWORD: process.env.PASSWORD
+};
