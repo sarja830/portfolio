@@ -1,7 +1,6 @@
 import { BrowserRouter } from "react-router-dom";
 
 import {
-  About,
   Contact,
   Experience,
   Research,
@@ -25,7 +24,6 @@ const App = () => {
           <Navbar />
           <Hero />
         </div>
-        <About />
         <Experience />
 
 

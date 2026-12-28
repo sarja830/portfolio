@@ -1,8 +1,4 @@
 import {
-    mobile,
-    backend,
-    creator,
-    web,
     javascript,
     typescript,
     html,
@@ -49,10 +45,6 @@ import { faJenkins } from "@fortawesome/free-brands-svg-icons";
 
 export const navLinks = [
     {
-        id: "about",
-        title: "About",
-    },
-    {
         id: "experience",
         title: "Experience",
     },
@@ -94,25 +86,6 @@ export const navLinks = [
 const resumeDownloadLink = "https://drive.google.com/uc?export=download&id=1qte9396ENtaz2Lx_0T4CvE3bgBlXOX_c";
 
 const resumeIframeviewLink = "https://drive.google.com/file/d/1qte9396ENtaz2Lx_0T4CvE3bgBlXOX_c/preview";
-
-const services = [
-    {
-        title: "Software Engineer",
-        icon: web,
-    },
-    {
-        title: "Backend Developer",
-        icon: mobile,
-    },
-    {
-        title: "Frontend Developer",
-        icon: backend,
-    },
-    {
-        title: "Full Stack Developer",
-        icon: creator,
-    },
-];
 
 const languages = [
     {
@@ -929,4 +902,4 @@ const contactViaEmail = 'mailto:sarth830@gmail.com'
 const mediumBlog = "https://medium.com/@sarthjain830/different-views-of-a-binary-tree-left-view-and-right-view-of-a-binary-tree-with-breadth-first-de4b5675bd69"
 
 
-export { name, services, awards, mediumBlog, githubLink, contactViaEmail, frameworks, leetcodeProfile, others, cloud, languages, experiences, testimonials, journals, qualities, projects, resumeIframeviewLink, resumeDownloadLink, certifications };
+export { name, awards, mediumBlog, githubLink, contactViaEmail, frameworks, leetcodeProfile, others, cloud, languages, experiences, testimonials, journals, qualities, projects, resumeIframeviewLink, resumeDownloadLink, certifications };

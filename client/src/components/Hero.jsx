@@ -54,7 +54,7 @@ const Hero = () => {
             {/* <ComputersCanvas /> */}
 
             <div className='absolute bottom-10 w-full flex justify-center items-center'>
-                <a href='#about'>
+                <a href='#experience'>
                     <div className='w-[35px] h-[64px] rounded-3xl border-4 border-secondary flex justify-center items-start p-2'>
                         {/* this is used for the component scrollig up and down using motion */}
                         <motion.div

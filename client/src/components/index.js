@@ -1,7 +1,6 @@
 import { EarthCanvas, StarsCanvas } from './canvas/index.js';
 import Hero from './Hero.jsx';
 import Navbar from './Navbar.jsx';
-import About from './About.jsx';
 import Resume from './Resume.jsx';
 
 import Experience from './Experience.jsx';
@@ -19,7 +18,6 @@ import Certifications from './Certifications.jsx';
 export {
   Hero,
   Navbar,
-  About,
   Experience,
   Projects,
   Research,
