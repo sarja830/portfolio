@@ -34,6 +34,9 @@ const ProjectCard = ({
 
                 <div className='relative w-full h-[230px]'>
                     <div
+                        data-umami-event={view_link !== undefined ? "project_click" : undefined}
+                        data-umami-event-project={name}
+                        data-umami-event-type="demo"
                         onClick={() => {
                             if (view_link !== undefined)
                                 window.open(view_link, "_blank")
@@ -51,6 +54,9 @@ const ProjectCard = ({
                         <div className='absolute inset-0 flex justify-end m-3 card-img_hover'>
                             {source_code_link !== undefined ?
                                 (<div
+                                    data-umami-event="project_click"
+                                    data-umami-event-project={name}
+                                    data-umami-event-type="source"
                                     onClick={(e) => {
                                         e.stopPropagation()
                                         window.open(source_code_link, "_blank")

@@ -40,26 +40,26 @@ const Footer = () => {
                                 <h4 className="text-xl mt-4  font-bold ">Let's keep in touch!</h4>
                                 <h5 className="mt-1 mb-2 text-secondary text-blueGray-500">Find me on any of these platforms</h5>
                                 <div className="mt-6 lg:mb-0 mb-6">
-                                    <a href="https://twitter.com/sarthjain830"
+                                    <a data-umami-event="profile_click" data-umami-event-site="twitter" data-umami-event-location="footer" href="https://twitter.com/sarthjain830"
                                        target="_blank"
                                        className=" text-twitter-regular shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2 inline-flex"
                                        type="button">
                                         <FontAwesomeIcon icon="fa-brands fa-twitter " className={`hover:bg-sky-400 hover:style={{color:"#111212"}} p-2`} size={"2x"} />
                                     </a>
-                                    <a href="https://www.linkedin.com/in/sarth830/"
+                                    <a data-umami-event="profile_click" data-umami-event-site="linkedin" data-umami-event-location="footer" href="https://www.linkedin.com/in/sarth830/"
                                        target="_blank"
                                        className=" text-facebook-regular shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2 inline-flex"
                                        type="button">
                                         <FontAwesomeIcon icon="fa-brands fa-facebook" className={`hover:bg-gradient-to-r hover:from-cyan-600 hover:to-blue-500 p-2`} size={"2x"} />
                                     </a>
-                                    <a href="https://www.instagram.com/sarthjain830/"
+                                    <a data-umami-event="profile_click" data-umami-event-site="instagram" data-umami-event-location="footer" href="https://www.instagram.com/sarthjain830/"
                                        target="_blank"
                                        className=" text-dribbble-regular shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2 inline-flex"
                                        type="button">
                                         <FontAwesomeIcon icon="fab fa-instagram " className={` hover:bg-gradient-to-r hover:from-indigo-500 hover:via-purple-500 hover:to-pink-500 p-2`} size={"2x"} />
                                     </a>
 
-                                    <a href="https://github.com/sarja830"
+                                    <a data-umami-event="profile_click" data-umami-event-site="github" data-umami-event-location="footer" href="https://github.com/sarja830"
                                        target="_blank"
                                        className=" text-github-regular shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2 inline-flex"
                                        type="button">
@@ -67,14 +67,14 @@ const Footer = () => {
                                         {/*<FontAwesomeIcon icon="fa-brands fa-github" style={{color: "#172a4a",}} />   size={"2x"} />*/}
                                     </a>
 
-                                    <a href="https://api.whatsapp.com/send/?phone=7162926593&text&type=phone_number&app_absent=0"
+                                    <a data-umami-event="profile_click" data-umami-event-site="whatsapp" data-umami-event-location="footer" href="https://api.whatsapp.com/send/?phone=7162926593&text&type=phone_number&app_absent=0"
                                        target="_blank"
                                        className=" text-github-regular shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2 inline-flex"
                                        type="button">
                                         <FontAwesomeIcon icon="fa-brands fa-whatsapp"  className={"hover:bg-green-500 p-2"} size={"2x"} />
                                     </a>
 
-                                    <a href="https://www.linkedin.com/in/sarth830/"
+                                    <a data-umami-event="profile_click" data-umami-event-site="linkedin" data-umami-event-location="footer" href="https://www.linkedin.com/in/sarth830/"
                                        target="_blank"
                                        className=" text-github-regular shadow-lg font-normal h-10 w-10 items-center justify-center align-center rounded-full outline-none focus:outline-none mr-2 inline-flex"
                                        type="button">
@@ -94,16 +94,16 @@ const Footer = () => {
                                                 className="text-blueGray-500 hover:hover:text-orange-400 block pb-2 text-sm">
 
                                             </a>
-                                            <a href="https://neuralshift.tech/"
+                                            <a data-umami-event="profile_click" data-umami-event-site="neuralshift" data-umami-event-location="footer" href="https://neuralshift.tech/"
                                                target="_blank"
                                                className="text-blueGray-500 hover:hover:text-orange-400 block pb-2 text-sm"> Personal Blog -Neural Shift</a>
 
                                             <a
-                                                href={githubLink} target="_blank"
+                                                data-umami-event="profile_click" data-umami-event-site="github" data-umami-event-location="footer" href={githubLink} target="_blank"
                                                 className="text-blueGray-500 hover:text-orange-400 block pb-2 text-sm">Github</a>
 
                                             <a
-                                                href={mediumBlog}
+                                                data-umami-event="profile_click" data-umami-event-site="medium" data-umami-event-location="footer" href={mediumBlog}
                                                 target="_blank"
                                                 className="text-blueGray-500 hover:text-blueGray-700 block pb-2 text-sm">
                                                 Medium Blogs</a>
@@ -113,11 +113,11 @@ const Footer = () => {
                                         <span className="block uppercase text-xs font-bold mb-2">Other Resources</span>
                                         <ul className="list-unstyled">
                                             <a
-                                                href={leetcodeProfile} target="_blank"
+                                                data-umami-event="profile_click" data-umami-event-site="leetcode" data-umami-event-location="footer" href={leetcodeProfile} target="_blank"
                                                 className="text-blueGray-500 hover:hover:text-orange-400 block pb-2 text-sm">
                                                 Leetcode Profile
                                             </a>
-                                            <a href={contactViaEmail}
+                                            <a data-umami-event="profile_click" data-umami-event-site="email" data-umami-event-location="footer" href={contactViaEmail}
                                                target="_blank"
                                                className="text-blueGray-500 hover:hover:text-orange-400 block pb-2 text-sm">
                                                 Contact via email

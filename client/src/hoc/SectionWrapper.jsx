@@ -1,12 +1,18 @@
+import { useRef } from "react";
 import { motion } from "framer-motion";
 
 import { styles } from "../styles";
 import { staggerContainer } from "../utils/motion";
+import { useSectionView } from "../utils/analytics";
 
 const StarWrapper = (Component, idName) =>
   function HOC() {
+    const sectionRef = useRef(null);
+    useSectionView(sectionRef, idName);
+
     return (
       <motion.section
+        ref={sectionRef}
         variants={staggerContainer()}
         initial='hidden'
         whileInView='show'

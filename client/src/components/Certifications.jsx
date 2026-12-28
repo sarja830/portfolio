@@ -11,6 +11,8 @@ const CertificationCard = ({ index, title, issuer, platform, credentialUrl }) =>
         <motion.div variants={fadeIn("up", "spring", index * 0.2, 0.5)}>
             <div
                 onClick={() => window.open(credentialUrl, "_blank")}
+                data-umami-event="certificate_click"
+                data-umami-event-certificate={title}
                 className='bg-tertiary p-4 rounded-lg hover:bg-[#151030] transition-all cursor-pointer border border-secondary hover:border-white group w-full'
             >
                 <div className='flex justify-between items-start'>

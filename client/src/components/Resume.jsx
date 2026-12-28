@@ -24,6 +24,7 @@ const Resume = () => {
             <div className='mt-10 flex flex-wrap gap-10'>
                 <button
                     onClick={() => setShow(!show)}
+                    data-umami-event={show ? undefined : "resume_view"}
                     type="button"
                     className="text-secondary text-[17px]  items-center  text-white bg-gradient-to-br from-pink-500 to-orange-400 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-pink-200 dark:focus:ring-pink-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center mr-2 mb-2"
                 >
@@ -31,6 +32,7 @@ const Resume = () => {
 
                 <button
                     onClick={(e) => {window.open(resumeDownloadLink, "_blank");}}
+                    data-umami-event="resume_download"
                     type="button"
                     className=" text-secondary text-[17px] items-center  text-white bg-gradient-to-br from-pink-500 to-orange-400 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-pink-200 dark:focus:ring-pink-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center mr-2 mb-2"
                 >

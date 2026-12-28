@@ -52,8 +52,8 @@ const Contact = () => {
           <p className='text-yellow-300 text-sm'>
             📧 <strong>Contact form is temporarily offline</strong><br />
             Please reach out to me via:<br />
-            💼 LinkedIn: <a href={linkedInUrl} target="_blank" rel="noopener noreferrer" className="text-white hover:text-blue-400 underline">{linkedInUrl}</a><br />
-            ✉️ Email: <a href={`mailto:${emailAddress}`} className="text-white hover:text-blue-400 underline">{emailAddress}</a>
+            💼 LinkedIn: <a data-umami-event="profile_click" data-umami-event-site="linkedin" data-umami-event-location="contact" href={linkedInUrl} target="_blank" rel="noopener noreferrer" className="text-white hover:text-blue-400 underline">{linkedInUrl}</a><br />
+            ✉️ Email: <a data-umami-event="profile_click" data-umami-event-site="email" data-umami-event-location="contact" href={`mailto:${emailAddress}`} className="text-white hover:text-blue-400 underline">{emailAddress}</a>
           </p>
         </div>
 

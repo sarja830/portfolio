@@ -34,6 +34,8 @@ const ResearchCard = ({
                      className="relative space-y-8 animate-pulse md:space-y-0 md:space-x-8 md:flex md:items-center">
                 {/*<div className='relative w-full h-[460px] '>*/}
                     <div
+                        data-umami-event="research_click"
+                        data-umami-event-paper={name}
                         onClick={() => window.open(source_code_link, "_blank")}
                         className='w-full h-full object-cover  cursor-pointer rounded-2xl'
                     >

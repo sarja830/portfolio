@@ -23,7 +23,7 @@ const ExperienceCard = ({ experience }) => {
             date={experience.date}
             iconStyle={{ background: experience.iconBg }}
             icon={
-                <div className='flex justify-center items-center w-full h-full cursor-pointer' onClick={() => window.open(experience.link, "_blank")}>
+                <div className='flex justify-center items-center w-full h-full cursor-pointer' data-umami-event="experience_click" data-umami-event-company={experience.title} onClick={() => window.open(experience.link, "_blank")}>
                     <img
                         src={experience.icon}
                         alt={experience.company_name}
@@ -33,7 +33,7 @@ const ExperienceCard = ({ experience }) => {
             }
         >
             <div>
-                <h3 className='text-white text-[24px] font-bold cursor-pointer' onClick={() => window.open(experience.link, "_blank")}>{experience.title}</h3>
+                <h3 className='text-white text-[24px] font-bold cursor-pointer' data-umami-event="experience_click" data-umami-event-company={experience.title} onClick={() => window.open(experience.link, "_blank")}>{experience.title}</h3>
                 <p
                     className='text-secondary text-[16px] font-semibold'
                     style={{ margin: 0 }}
@@ -49,7 +49,7 @@ const ExperienceCard = ({ experience }) => {
 
                     >
                         <div>
-                            <h3 className='text-white text-[24px] font-bold cursor-pointer' onClick={() => window.open(point.link, "_blank")}>{point.title}</h3>
+                            <h3 className='text-white text-[24px] font-bold cursor-pointer' data-umami-event="experience_click" data-umami-event-company={point.title} onClick={() => window.open(point.link, "_blank")}>{point.title}</h3>
                             <p
                                 className='text-secondary text-[16px] font-semibold'
                                 style={{ margin: 0 }}
@@ -100,12 +100,13 @@ const ExperienceCard = ({ experience }) => {
                         type="button"
                         className=" text-secondary mt-5  text-[17px] items-center  text-white bg-gradient-to-br from-pink-500 to-orange-400 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-pink-200 dark:focus:ring-pink-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center mr-2 mb-2"
                     >
-                        <a target="_blank" href={experience.viewTranscript}> View Transcript </a>
+                        <a target="_blank" href={experience.viewTranscript} data-umami-event="transcript_view"> View Transcript </a>
                     </button>
                         {experience.transcriptLink ? (
 
                             <button
                                 onClick={(e) => {window.open(experience.transcriptLink, "_blank");}}
+                                data-umami-event="transcript_download"
                                 type="button"
                                 className=" text-secondary text-[17px] items-center  text-white bg-gradient-to-br from-pink-500 to-orange-400 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-pink-200 dark:focus:ring-pink-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center mr-2 mb-2"
                             >
