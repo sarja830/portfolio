@@ -406,12 +406,12 @@ const testimonials = [
 ];
 const name = {
     name: ["Sarthak"],
-    descriptionLine1: "This website is a reflection of my passion for web development and my commitment to learn innovative and engaging technologies.\n",
-    descriptionLine2: "Thank you for visiting, and I hope you enjoy exploring my work!"
+    descriptionLine1: "Founding engineer at Trulogik, building enterprise GenAI and distributed systems that automate healthcare claims and prior authorization audits.",
+    descriptionLine2: "Previously at Paytm, where I built high-throughput notification and product ingestion services."
 
 }
 const qualities =
-    ["Avid Learner", "Curious", "Enthusiastic", "Hardworking"]
+    ["Event-Driven Systems", "Cloud Architecture", "Enterprise GenAI", "Distributed Systems"]
 const projects = [
     {
         name: "Neural Shift",

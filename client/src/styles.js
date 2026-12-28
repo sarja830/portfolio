@@ -6,7 +6,7 @@ const styles = {
     heroHeadText:
         "font-black text-white lg:text-[80px] sm:text-[60px] xs:text-[50px] text-[40px] lg:leading-[98px] mt-2",
     heroQualityText:
-        "font-black bg-gradient-to-r from-pink-600 via-pink-500 to-pink-400 inline-block text-transparent bg-clip-text lg:text-[50px] sm:text-[30px] xs:text-[20px] text-[40px] lg:leading-[98px] mt-2",
+        "font-black bg-gradient-to-r from-pink-600 via-pink-500 to-pink-400 inline-block text-transparent bg-clip-text lg:text-[50px] sm:text-[30px] text-[24px] lg:leading-[98px] mt-2",
     heroSubText:
         "text-white font-medium lg:text-[25px] sm:text-[26px] xs:text-[20px] text-[16px] lg:leading-[40px]",
 
