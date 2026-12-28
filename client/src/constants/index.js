@@ -254,18 +254,18 @@ const githubLink = "https://github.com/sarja830";
 const experiences = [
     {
         title: "Trulogik",
-        company_name: "Senior Software Engineer",
+        company_name: "Founding Senior Software Engineer",
         icon: trulogik,
         iconBg: "white",
         date: "August 2024 - Present",
         points: [
             "Engineered an event-driven microservices architecture for audit automation using GenAI— handling ingestion, auditing, and lifecycle transitions projected to deliver $15M+ annual cost savings",
-            "Engineered secure file upload solution using Azure Blob Storage SAS tokens with cryptographic ETag validation and event-driven callback confirmation, bypassing backend file handling",
+            "Developed secure file upload solution using Azure Blob Storage SAS tokens with cryptographic ETag validation and event-driven callback confirmation, bypassing backend file handling",
             "Architected high-performance Data Feeder Service for Excel-based claim ingestion, implementing duplicate detection, transactional integrity, and parallel batch processing to achieve throughput of 12K+ records/minute",
             "Designed and optimized database schemas for Quick Claims Manager using normalization and strategic indexing, improving query performance and enabling efficient multi-table join operations",
             "Implemented Azure AD OAuth 2.0 authentication architecture by creating frontend and backend app registrations with custom API scopes and cross-app permissions, enabling secure role-based access control across microservices",
-            "Developed a comprehensive state-driven workflow system for claims processing with integrated RBAC enforcement, enabling granular access permissions and automated status transitions, decreasing resolution time by 2 days",
-            "Delivered a scalable system for claim assignment, expediting processing by 40% and improving supervisors efficiency by 35%, with a modular design for flexible strategy integration"
+            "Built state-driven workflow engine with RBAC enforcement, enabling granular claim access control and automated lifecycle transitions, reducing claim resolution time by 2 days",
+            "Delivered scalable system for claim assignment, expediting processing by 40% and improving supervisors efficiency by 35%, with modular design for flexible strategy integration"
         ],
         link: "https://trulogik.com/"
     },
@@ -276,9 +276,9 @@ const experiences = [
         iconBg: "white",
         date: "February 2023 - May 2023",
         points: [
-            "Collaborated with a local entrepreneur to create a web app aimed at streamlining operational efficiency, leading to a 113% surge in traffic growth and a 27% boost in sales",
+            "Collaborated with local entrepreneur to create web app to streamline operational efficiency, leading to 113% surge in traffic growth and 27% boost in sales",
             "Optimized financial record keeping efficiency by automating 99% of manual tasks through seamless integration of invoices with QuickBooks in XML format using SOAP server",
-            "Incorporated maps to strategize the most optimal execution of jobs, enhancing the efficacy of the entire system thereby reducing cost of operations by 30%"
+            "Incorporated maps to strategize the most optimal execution of jobs, enhancing the efficacy of the entire system, thereby reducing cost of operations by 30%"
         ],
         link: "https://www.lifetreewny.com/"
     },
@@ -343,8 +343,8 @@ Issued by TechBuffalo and UB Blackstone Launchpad`
         iconBg: "white",
         date: "January 2021 - July 2022",
         points: [
-            "Engineered a multi-channel notifications engine for Paytm Creditmate employing Spring Boot and Kafka with multithreading, achieving a throughput of 4000 notifications per sec",
-            "Built an end-to-end event-driven microservice architecture for file upload, enabling sellers to bulk manage products, reducing the processing time from 24+ hours to 5 minutes",
+            "Engineered multi-channel notifications engine for Paytm Creditmate employing Spring Boot and Kafka with multithreading, achieving throughput of 4000 notifications per sec",
+            "Designed scalable file ingestion pipeline with parallel chunk processing, idempotent workflows, and RabbitMQ-based event coordination to enable high-volume product onboarding",
             "Designed and implemented an ONDC product ingestion flow using Spring Boot and Kafka, enabling seamless integration of over 50000 products daily and driving a $5M annual revenue increase for Paytm Mall",
             "Enhanced the performance of internal RESTful APIs for product and category catalog by implementing advanced caching and pagination strategies, achieving a 20% reduction in response time and fewer database calls"
         ],
