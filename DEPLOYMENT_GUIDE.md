@@ -19,13 +19,13 @@ With your actual contact details.
 ### 2. Update Repository Name (if needed)
 In `client/vite.config.js`, make sure the `base` property matches your GitHub repository name:
 ```javascript
-base: '/PersonalPortfolioMern3d/', // Should match your repo name
+base: '/portfolio/', // Should match your repo name
 ```
 
 ### 3. Push to GitHub
 ```bash
-git add .
-git commit -m "Prepare for GitHub Pages deployment"
+git add client/src   # add only the files you changed
+git commit -m "Describe your change"
 git push origin main
 ```
 
@@ -35,12 +35,12 @@ git push origin main
 3. Under **Source**, select **GitHub Actions**
 
 ### 5. Deploy
-The GitHub Action will automatically:
+Every push to `main` runs `.github/workflows/deploy.yml`, which will automatically:
 - Install dependencies
 - Build the project
 - Deploy to GitHub Pages
 
-Your site will be available at: `https://[your-username].github.io/PersonalPortfolioMern3d/`
+Your site will be available at: `https://sarja830.github.io/portfolio/`
 
 ## 📧 Contact Form Alternative
 
