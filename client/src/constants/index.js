@@ -265,7 +265,7 @@ const experiences = [
             "Designed and optimized database schemas for Quick Claims Manager using normalization and strategic indexing, improving query performance and enabling efficient multi-table join operations",
             "Implemented Azure AD OAuth 2.0 authentication architecture by creating frontend and backend app registrations with custom API scopes and cross-app permissions, enabling secure role-based access control across microservices",
             "Built state-driven workflow engine with RBAC enforcement, enabling granular claim access control and automated lifecycle transitions, reducing claim resolution time by 2 days",
-            "Delivered scalable system for claim assignment, expediting processing by 40% and improving supervisors efficiency by 35%, with modular design for flexible strategy integration"
+            "Delivered scalable system for claim assignment, expediting processing by 40% and improving supervisors' efficiency by 35%, with modular design for flexible strategy integration"
         ],
         link: "https://trulogik.com/"
     },
